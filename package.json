@@ -61,7 +61,7 @@
     "@commitlint/types": "^21.2.3",
     "@eslint/js": "^10.0.1",
     "@types/pngjs": "^6.0.5",
-    "cross-spawn": "^7.1.2",
+    "cross-spawn": "^8.0.0",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "husky": "^9.1.7",
