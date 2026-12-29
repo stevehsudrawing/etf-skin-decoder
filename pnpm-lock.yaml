@@ -200,9 +200,6 @@ importers:
       '@types/pngjs':
         specifier: ^6.0.5
         version: 6.0.5
-      cross-spawn:
-        specifier: ^7.1.2
-        version: 7.1.2
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.6.1)
