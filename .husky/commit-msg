@@ -1,1 +1,3 @@
-pnpm exec commitlint --edit "$1"
+# Temporarily disable it due to "Found rules without implementation:
+# header-breaking-change" bug.
+# pnpm exec commitlint --edit "$1"
